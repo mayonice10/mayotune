@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#0d100e"/>
+  <rect x="44" y="44" width="424" height="424" rx="88" fill="#161b18" stroke="#4ade80" stroke-width="14"/>
+  <text x="256" y="330" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="250" fill="#4ade80">マ</text>
+</svg>

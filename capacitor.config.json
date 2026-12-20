@@ -1,0 +1,10 @@
+{
+  "appId": "com.mayotune.player",
+  "appName": "mayotune",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": true,
+    "backgroundColor": "#0d100e"
+  }
+}

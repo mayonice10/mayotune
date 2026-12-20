@@ -1,0 +1,16 @@
+{
+  "name": "mayotune",
+  "version": "1.0.0",
+  "description": "mayotune - Offline Retro Cassette Local Music Player",
+  "private": true,
+  "scripts": {
+    "prepare-web": "mkdir -p www && cp index.html manifest.webmanifest icon.svg sw.js www/"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}
